@@ -1,4 +1,4 @@
-\# texpack
+# texpack
 
 
 
@@ -6,7 +6,7 @@ A zero-dependency Python CLI for researchers and scientists to clean messy LaTeX
 
 
 
-\## Installation
+## Installation
 
 
 
@@ -22,7 +22,7 @@ pip install git+https://github.com
 
 
 
-\## Usage
+## Usage
 
 
 
@@ -40,7 +40,7 @@ texpack flatten main.tex -o submission.tex
 
 
 
-\### 2. Clean Temporary Build Artifacts
+### 2. Clean Temporary Build Artifacts
 
 Removes `.aux`, `.log`, `.out`, `.bbl`, `.synctex.gz`, and other compiler clutter:
 
