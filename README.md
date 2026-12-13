@@ -16,7 +16,7 @@ Install directly from GitHub:
 
 ```bash
 
-pip install git+https://github.com
+pip install git+https://github.com/Yakos-kiz/texpack.git
 
 ```
 
