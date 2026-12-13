@@ -1,5 +1,5 @@
 # texpack
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25140377.svg)](https://doi.org/10.5281/zenodo.25140377)
 
 
 A zero-dependency Python CLI for researchers and scientists to clean messy LaTeX build artifacts and flatten multi-file LaTeX manuscripts (`\\input` / `\\include`) into a single submission-ready `.tex` file.
