@@ -63,4 +63,5 @@ Preview what would be deleted first with `--dry-run`:
 texpack clean --dry-run
 
 ```
-
+---
+*Developed by [Yakos-kiz](https://github.com/Yakos-kiz).*
