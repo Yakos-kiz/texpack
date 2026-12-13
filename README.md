@@ -26,7 +26,7 @@ pip install git+https://github.com
 
 
 
-\### 1. Flatten a Multi-File Paper for arXiv / Journal Submission
+### 1. Flatten a Multi-File Paper for arXiv / Journal Submission
 
 Recursively resolves all `\\input{...}` and `\\include{...}` directives into a single standalone file:
 
